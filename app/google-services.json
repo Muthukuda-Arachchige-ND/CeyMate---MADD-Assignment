@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139473298869",
+    "project_id": "ceymate-1d974",
+    "storage_bucket": "ceymate-1d974.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139473298869:android:b0da620e4a93417fb4e5fc",
+        "android_client_info": {
+          "package_name": "com.example.ceymate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFc2R_z3LTF7eKvWCekO_TtbWFj29ppGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

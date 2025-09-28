@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="locations_array">
+        <item>Sigiriya</item>
+        <item>Ella</item>
+        <item>Galle</item>
+        <item>Kandy</item>
+        <item>Colombo</item>
+        <item>Yala</item>
+        <item>Mirissa</item>
+    </string-array>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GuideDetails">
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:text="Select your location"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/spnLocation"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:entries="@array/locations_array"/>
+
+            <TextView
+                android:text="Languages you speak"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Multi-select with CheckBoxes -->
+            <LinearLayout
+                android:id="@+id/langBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="8dp">
+
+                <CheckBox android:id="@+id/cbEnglish" android:text="English"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <CheckBox android:id="@+id/cbSinhala" android:text="Sinhala"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <CheckBox android:id="@+id/cbTamil" android:text="Tamil"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <CheckBox android:id="@+id/cbHindi" android:text="Hindi"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <CheckBox android:id="@+id/cbFrench" android:text="French"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/edtBio"
+                android:hint="Short bio (optional)"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minLines="3"/>
+
+            <EditText
+                android:id="@+id/edtRate"
+                android:hint="Hourly rate (e.g., 25-50 USD)"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnSaveGuide"
+                android:text="Save guide profile"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
